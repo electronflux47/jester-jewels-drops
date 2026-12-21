@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jester Jewels Drops</string>
+
+    <string name="splash_title">JESTER JEWELS DROPS</string>
+    <string name="splash_subtitle">LIGHT THE HALL ON THE BEAT</string>
+    <string name="splash_loading">LOADING</string>
+
+    <string name="menu_title">JESTER JEWELS</string>
+    <string name="menu_tagline">FOLLOW THE JESTER · LIGHT EVERY LANTERN ON THE BEAT</string>
+    <string name="menu_empty_hint">THE JESTER IS STILL WAITING FOR THE FIRST FLAME</string>
+    <string name="cta_play">PLAY</string>
+    <string name="cta_rooms">ROOMS</string>
+    <string name="cta_rules">RULES</string>
+    <string name="cta_again">PLAY AGAIN</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_close">CLOSE</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_go">GO</string>
+
+    <string name="stat_best">BEST</string>
+    <string name="stat_chain">CHAIN</string>
+    <string name="stat_halls">HALLS</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_lanterns">LANTERNS</string>
+    <string name="stat_best_chain">BEST CHAIN</string>
+    <string name="badge_new_best">NEW BEST</string>
+    <string name="halls_value">%1$d / %2$d</string>
+
+    <string name="chip_tempo">TEMPO ASSIST</string>
+    <string name="chip_beat">BEAT RING</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="state_lit">LIT</string>
+    <string name="state_dark">DARK</string>
+    <string name="state_disabled">DISABLED</string>
+
+    <string name="game_room_label">ROOM %1$d / %2$d</string>
+    <string name="game_score">SCORE %1$d</string>
+    <string name="game_multiplier">x%1$s</string>
+    <string name="game_phase_demo">THE JESTER SHOWS</string>
+    <string name="game_phase_recall">YOUR TURN</string>
+    <string name="game_phase_encore">ENCORE</string>
+    <string name="game_phase_over">THE HALL IS STILL</string>
+    <string name="game_hint">LIGHT EACH LANTERN ON THE BEAT</string>
+    <string name="game_tempo">TEMPO %1$d MS</string>
+    <string name="game_favour">FAVOUR</string>
+
+    <string name="cd_logo">THE JESTER EMBLEM</string>
+    <string name="cd_jester">THE COURT JESTER</string>
+    <string name="cd_leave">LEAVE THE HALL</string>
+    <string name="cd_pause">PAUSE THE HALL</string>
+    <string name="cd_lantern">LANTERN %1$d</string>
+    <string name="cd_bell">THE FAVOUR BELL</string>
+    <string name="cd_crest">THE JEWELLED CREST</string>
+    <string name="cd_door">A PALACE DOOR</string>
+
+    <string name="over_title_wrong">THE HALL GOES DARK</string>
+    <string name="over_title_candles">THE LAST CANDLE DIES</string>
+    <string name="over_title_palace">THE PALACE OPENS A DOOR</string>
+    <string name="over_sub_wrong">ROOM %1$d · SEQUENCE %2$d · WRONG LANTERN</string>
+    <string name="over_sub_candles">ROOM %1$d · SEQUENCE %2$d · CANDLES SPENT</string>
+    <string name="over_sub_palace">ROOM %1$d · SEQUENCE %2$d · EVERY DOOR OPEN</string>
+    <string name="over_unlock">%1$s UNLOCKED</string>
+
+    <string name="rooms_title">THE PALACE</string>
+    <string name="rooms_progress">%1$d / %2$d</string>
+    <string name="room_meta">%1$d LANTERNS · %2$d MS</string>
+    <string name="room_sealed">SEALED</string>
+    <string name="room_unlock_hint">CLEAR %1$d PERFECT CHAINS IN %2$s</string>
+    <string name="room_current">YOU ARE HERE</string>
+
+    <string name="room_1_name">THRONE HALL</string>
+    <string name="room_2_name">MASQUERADE GALLERY</string>
+    <string name="room_3_name">CLOCK TOWER</string>
+    <string name="room_4_name">MIRROR VAULT</string>
+    <string name="room_5_name">ROYAL OBSERVATORY</string>
+    <string name="room_1_effect">DRIFTING EMBER MOTES</string>
+    <string name="room_2_effect">FALLING CONFETTI RIBBONS</string>
+    <string name="room_3_effect">SLOW GEAR SHADOWS ON THE WALL</string>
+    <string name="room_4_effect">LANTERN GLOW MIRRORED IN THE FLOOR</string>
+    <string name="room_5_effect">AN AURORA BAND ACROSS THE DOME</string>
+
+    <string name="rules_title">HOW THE HALL WORKS</string>
+    <string name="rules_1">LIGHT EACH LANTERN ON THE BEAT</string>
+    <string name="rules_2">LOOSE TIMING DRIFTS THE JESTER TEMPO</string>
+    <string name="rules_3">A WRONG LANTERN DARKENS THE HALL</string>
+    <string name="rules_4">THREE PERFECT CHAINS OPEN THE NEXT ROOM</string>
+    <string name="pause_title">THE JESTER WAITS</string>
+    <string name="pause_body">ROOM %1$d · SCORE %2$d</string>
+</resources>
